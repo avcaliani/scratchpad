@@ -1,0 +1,11 @@
+# Clojure caches and editor metadata
+.cpcache/
+.clj-kondo/
+.lsp/
+.bb-cache/
+.nrepl-port
+.lein-failures
+
+# JVM build output
+*.class
+target/
