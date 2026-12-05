@@ -5,8 +5,6 @@
 ![Clojure](https://img.shields.io/badge/Clojure-5881D8?logo=clojure&logoColor=white)
 ![Babashka](https://img.shields.io/badge/Babashka-FFCA28?logo=clojure&logoColor=black)
 
-## TL;DR;
-
 Compare CLI argument parsing across languages by building spell scripts that accept similar arguments and print them.
 
 | Script | Language | Libs? |
@@ -18,13 +16,3 @@ Compare CLI argument parsing across languages by building spell scripts that acc
 
 > [!NOTE]
 > The way to run each script is described in its opening comments.
-
-## Arguments
-
-```bash
-target           # positional string, required
--p, --power      # integer, 1 through 5, default 1
--v, --verbose    # boolean, default false
--e, --effects    # comma-separated list, default []
--h, --help       # usage
-```
