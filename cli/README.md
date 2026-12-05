@@ -16,3 +16,11 @@ Compare CLI argument parsing across languages by building spell scripts that acc
 
 > [!NOTE]
 > The way to run each script is described in its opening comments.
+
+**Try to use `make`!!**
+
+```bash
+make -C cli                # all scripts
+make -C cli POWER=5        # all scripts, power 5
+make -C cli python POWER=2 # Python only, power 2
+```
